@@ -1,0 +1,22 @@
+spring:
+  datasource:
+    url: jdbc:mysql://127.0.0.1:13306/readview_lab?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai
+    username: root
+    password: root
+    hikari:
+      maximum-pool-size: 16
+      minimum-idle: 4
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:schema.sql
+
+app:
+  redis:
+    address: redis://127.0.0.1:16379
+
+logging:
+  level:
+    root: INFO
+    com.newbieking.readviewlab: INFO
+    org.redisson: WARN
